@@ -10,9 +10,11 @@ public class Student {
 		Mian m = new Mian();
 		
 		System.out.println("Hellomy name is"+ m.name+ 
-				"my age is "+m.age+
+				"my age is "+
 				"The module is:"+m.module);
 	}
+	
+
 	
 	
 	
